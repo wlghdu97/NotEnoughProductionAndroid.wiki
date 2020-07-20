@@ -15,4 +15,4 @@ To make a process, you need a name for process, and a root recipe and its one ta
 
 Just like [Factorio's blueprint string](https://wiki.factorio.com/Blueprint_string_format), processes are able to be exported as string.
 
-> You can find example process strings [here](https://github.com/wlghdu97/NotEnoughProductionAndroid/wiki/Example-process-string-list
+> You can find example process strings [here](https://github.com/wlghdu97/NotEnoughProductionAndroid/wiki/Example-process-string-list)
