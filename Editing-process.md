@@ -34,4 +34,4 @@ Attach process | Copies entire selected process to target element's process. (e.
 
 ## Disconnecting recipe
 
-When disconnecting, If there is no connection in the recipe to be disconnected, the recipe will be automatically removed.
+When disconnecting, In the root recipe of the recipe to be disconnected, the recipe is automatically removed if there is no connection or the connection is lost.
