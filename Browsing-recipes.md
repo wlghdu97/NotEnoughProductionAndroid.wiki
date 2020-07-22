@@ -8,7 +8,7 @@ Item browser shows all items and fluids that stored in database, but it doesn't 
 
 ![browser](https://user-images.githubusercontent.com/54768761/87919330-95891580-cab2-11ea-8f7f-52f6c40f414d.png)
 
-Element details shows recipes and usages of element, just like "not enough items". If element is ore dictionary list, it shows ore dictionary list and replacement element list of ore dictionary name instead of recipes list. If you click element of recipes or usages, it shows element detail of clilcked one.
+Element details shows recipes and usages of element, just like "not enough items". If element is ore dictionary list, it shows ore dictionary list and replacement element list of ore dictionary name instead of recipes list. If you click element of recipes or usages, it shows element detail of clicked one.
 
 > Element consists of following types, item, fluid, ore dictionary name, replacement list.
 
