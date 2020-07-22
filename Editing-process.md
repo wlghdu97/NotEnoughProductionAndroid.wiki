@@ -4,6 +4,8 @@
 
 In process editor, recipes are displayed as a list, which is [DFS](https://en.wikipedia.org/wiki/Depth-first_search) ordered. Depth of recipe is the depth of recipe node in the DFS tree. Each recipe card shows its properties, input elements, and output elements.
 
+> Element consists of following types, item, fluid, ore dictionary name, replacement list.
+
 ## Connection status
 
 Every elements in entire recipe nodes have its connection status. If one element is connected with more than one other element, it can have multiple connection statuses. Here is the all possible connection status list-
@@ -29,3 +31,7 @@ Connect to existing | Connects recipe to existing recipe node. If connecting to 
 Connect to new recipe | Connects recipe with new recipe queried from local database.
 Attach supplier | Attaches supplier recipe to element. Supplier is a special recipe that marks target element as base ingredient. It is useful to specific connections that handle multiple inputs. (e.g : Oxygen gas in default molten polyethylene process)
 Attach process | Copies entire selected process to target element's process. (e.g : Electronic circuit, molten polyethylene process in solar panel process)
+
+## Disconnecting recipe
+
+When disconnecting, If there is no connection in the recipe to be disconnected, the recipe will be automatically removed.
