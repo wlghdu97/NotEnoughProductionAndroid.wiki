@@ -15,6 +15,17 @@ icon | name | description
 ![connect_to_parent](https://user-images.githubusercontent.com/54768761/88187894-13474f80-cc72-11ea-9a02-1931eb66ac23.png) | Connect to parent | If output element, it means element is connected with its parent recipe node's input element. Default output elements' status is this. If input element, it means element is connected with its child recipe node's output element.
 ![mark_not_consumed](https://user-images.githubusercontent.com/54768761/88188295-9b2d5980-cc72-11ea-9b80-7fc140e620e1.png) | Not consumed | It means element of recipe node is not consumed during process. Marked element is not counted as base ingredient, nor byproduct.
 ![disconnected](https://user-images.githubusercontent.com/54768761/88189546-222f0180-cc74-11ea-92a6-2f53e060933c.png) | Disconnected | If input element, this element is a base ingredient, if output, element is a byproduct.
-> recycled outputs : Byproduct output element that connected to its child recipe node's input element (e.g: Diluted sulfuric acid in default molten polyethylene process)
-> cell link : Like recycled output, but with empty cell (e.g: Empty cells in default molten polyethylene process)
 
+> - recycled outputs : Byproduct output element that connected to its child recipe node's input element (e.g: Diluted sulfuric acid in default molten polyethylene process)
+> - cell link : Like recycled output, but with empty cell (e.g: Empty cells in default molten polyethylene process)
+
+## Connecting recipe
+
+To connect recipe, click menu button of the target element. Connecting is only viable when connecting input to output or output to input. You can only connect existing recipe nodes when connecting to parent. Here's list of connecting methods-
+
+method | description
+------ | -----------
+Connect to existing | Connects recipe to existing recipe node. If connecting to parent, possible depth is N < Current recipe depth, opposite is N ≥ Current recipe depth.
+Connect to new recipe | Connects recipe with new recipe queried from local database.
+Attach supplier | Attaches supplier recipe to element. Supplier is a special recipe that marks target element as base ingredient. It is useful to specific connections that handle multiple inputs. (e.g : Oxygen gas in default molten polyethylene process)
+Attach process | Copies entire selected process to target element's process. (e.g : Electronic circuit, molten polyethylene process in solar panel process)
