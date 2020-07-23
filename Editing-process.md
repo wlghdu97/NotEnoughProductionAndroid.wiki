@@ -32,6 +32,8 @@ Connect to new recipe | Connects recipe with new recipe queried from local datab
 Attach supplier | Attaches supplier recipe to element. Supplier is a special recipe that marks target element as base ingredient. It is useful to specific connections that handle multiple inputs. (e.g : Oxygen gas in default molten polyethylene process)
 Attach process | Copies entire selected process to target element's process. (e.g : Electronic circuit, molten polyethylene process in solar panel process)
 
+> Warning : A process cannot have same recipes. If the previously added recipe is added again, it automatically connects target element to previous recipe.
+
 ## Disconnecting recipe
 
 When disconnecting, In the root recipe of the recipe to be disconnected, the recipe is automatically removed if there is no connection or the connection is lost.
